@@ -1,3 +1,5 @@
+基于[Github REST API V3](https://docs.github.com/en/rest)开发的iOS客户端。
+
 <div><a href="https://apps.apple.com/cn/app/zlgithubclient/id1498787032"><img src="https://gitee.com/existorlive/exist-or-live-pic/raw/master/appstoredownload.png" width=150></a></div>
 
 - Objective-c 2.0
@@ -5,7 +7,7 @@
 - Cocoapods 1.9.1
 - iOS >= 11.0
 
-基于[Github REST API V3](https://docs.github.com/en/rest)开发的iOS客户端。目前支持以下的功能：
+目前支持以下的功能：
 
 - 支持Github OAuth登录 和 Access Token 登录
 - 查询和修改登录用户的profile
